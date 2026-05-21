@@ -1,0 +1,12 @@
+{
+  "name": "AMO",
+  "description": "A high-fidelity AI voice-controlled computer assistant dashboard featuring virtual file management, office automation, and real-time command processing.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "AI Voice Integration",
+    "Office Automation",
+    "Virtual Desktop HUD"
+  ]
+}
